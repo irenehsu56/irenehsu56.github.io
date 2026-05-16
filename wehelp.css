@@ -1,0 +1,63 @@
+body{background-color: #F6F5F3}
+.wehelp{
+    display: flex;
+    justify-content: center;/*水平置中*/
+    align-items: center;/*垂直對齊*/
+    height: 100px;
+    background-color: #b79775;
+}
+.title{
+    font-size:35px;
+    font-weight: bold;
+    text-align: center;/*文字置中*/
+    color: #373027;
+}
+
+#question{
+    padding: 20px 10px 0px 20px;
+    margin: 30px 70px ;
+    background-color: #eedfc3;
+    font-weight: bold;
+    font-size: 22px;
+    color: #403c3a;
+    border-radius:12px;
+    box-shadow:0 2px 8px rgba(0,0,0,0.1);
+}
+#content{
+    width: 90%;
+    padding: 30px 40px 30px;
+    font-size: 18px;
+    color: #524e4d;
+    line-height:1.8;
+}
+@media(max-width:1250px){
+    /*螢幕寬度小於1250px(平板)，套用這個區塊的CSS*/
+    .title{
+        font-size:30px;
+    }
+    #question{
+        margin: 20px 47px;
+        font-size:19px;
+    }
+    #content{
+        padding: 20px 27px;
+        font-size:14px;
+    }
+}
+@media(max-width:500px){
+    /*螢幕寬度小於500px(手機)，套用這個區塊的CSS*/
+    .wehelp{
+        height: 80px;
+    }
+    .title{
+        font-size:25px;
+    }
+    #question{
+        margin: 15px 35px;
+        font-size:16px;
+    }
+    #content{
+        padding: 15px 20px;
+        font-size:12px;
+    }
+}
